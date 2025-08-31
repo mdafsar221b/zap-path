@@ -18,7 +18,7 @@ No clutter. Just you, your streak, and your aura.
 
 | Main Screen | Aura Points | Extra Grind |
 |-------------|-------------|-------------|
-| ![Main](./public/main.jpg) | ![Aura Points](./public/aura-points.jpg) | ![Custom Grind](./public/grind.jpg.png) |
+| ![Main](./public/main.jpg) | ![Aura Points](./public/aura-points.jpg) | ![Custom Grind](./public/grind.jpg) |
 
 ---
 
